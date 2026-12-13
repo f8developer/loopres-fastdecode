@@ -1,0 +1,27 @@
+MODEL 4B (random weights) parameters=4.02B
+EQUIV 4B (random weights): top_choice_agreement=0.8359 relative_logit_error=5.7e-02 positions=128
+SWEEP 4B (random weights) history=1000 batch=1 stock: 62.0 ms/step 16 tok/s peak=8.0GiB
+SWEEP 4B (random weights) history=1000 batch=1 fast: 61.5 ms/step 16 tok/s peak=8.0GiB
+SWEEP 4B (random weights) history=1000 batch=2 stock: 63.2 ms/step 32 tok/s peak=8.3GiB
+SWEEP 4B (random weights) history=1000 batch=2 fast: 62.1 ms/step 32 tok/s peak=8.5GiB
+SWEEP 4B (random weights) history=1000 batch=4 stock: 65.2 ms/step 61 tok/s peak=9.1GiB
+SWEEP 4B (random weights) history=1000 batch=4 fast: 62.5 ms/step 64 tok/s peak=9.3GiB
+SWEEP 4B (random weights) history=1000 batch=8 stock: 74.0 ms/step 108 tok/s peak=10.6GiB
+SWEEP 4B (random weights) history=1000 batch=8 fast: 65.6 ms/step 122 tok/s peak=11.0GiB
+SWEEP 4B (random weights) history=4000 batch=1 stock: 70.9 ms/step 14 tok/s peak=9.1GiB
+SWEEP 4B (random weights) history=4000 batch=1 fast: 62.2 ms/step 16 tok/s peak=9.1GiB
+SWEEP 4B (random weights) history=4000 batch=2 stock: 78.2 ms/step 26 tok/s peak=10.6GiB
+SWEEP 4B (random weights) history=4000 batch=2 fast: 64.3 ms/step 31 tok/s peak=10.7GiB
+SWEEP 4B (random weights) history=4000 batch=4 stock: 87.3 ms/step 46 tok/s peak=13.5GiB
+SWEEP 4B (random weights) history=4000 batch=4 fast: 67.9 ms/step 59 tok/s peak=13.8GiB
+SWEEP 4B (random weights) history=4000 batch=8 stock: out of memory
+SWEEP 4B (random weights) history=4000 batch=8 fast: out of memory
+SWEEP 4B (random weights) history=12000 batch=1 stock: 97.2 ms/step 10 tok/s peak=12.0GiB
+SWEEP 4B (random weights) history=12000 batch=1 fast: 70.1 ms/step 14 tok/s peak=12.1GiB
+SWEEP 4B (random weights) history=12000 batch=2 stock: 118.7 ms/step 17 tok/s peak=16.5GiB
+SWEEP 4B (random weights) history=12000 batch=2 fast: 76.9 ms/step 26 tok/s peak=16.6GiB
+SWEEP 4B (random weights) history=12000 batch=4 stock: out of memory
+SWEEP 4B (random weights) history=12000 batch=4 fast: out of memory
+SWEEP 4B (random weights) history=12000 batch=8 stock: out of memory
+SWEEP 4B (random weights) history=12000 batch=8 fast: out of memory
+exit=0 hottest_junction=92C

@@ -1,0 +1,6 @@
+# loopres_check.py, 2026-12-13
+# GPU (authors' Triton kernel) vs CPU (their PyTorch path), relative error, forward and backward
+CHECK sources=1 rows=7: out=0.0e+00 source_grads=0.0e+00 static_key_grads=0.0e+00 loop_key_grad=0.0e+00 content_key_grad=0.0e+00
+CHECK sources=4 rows=300: out=3.6e-05 source_grads=3.0e-03 static_key_grads=1.1e-06 loop_key_grad=1.2e-06 content_key_grad=9.6e-07
+CHECK sources=7 rows=1031: out=5.1e-05 source_grads=3.0e-03 static_key_grads=1.4e-06 loop_key_grad=1.5e-06 content_key_grad=1.3e-06
+exit=0 hottest_junction=62C

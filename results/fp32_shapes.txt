@@ -1,0 +1,7 @@
+FP32SHAPE 0.6B fp32 stock vs fp32 fast: top_choice_agreement=1.0000 relative_logit_error=1.1e-06 positions=128
+FP32SHAPE 0.6B bf16 stock vs bf16 fast: top_choice_agreement=0.9844 relative_logit_error=8.9e-03 positions=128
+FP32SHAPE 0.6B bf16 stock vs fp32 stock: top_choice_agreement=0.9688 relative_logit_error=1.5e-02 positions=128
+FP32SHAPE 4B fp32 stock vs fp32 fast: top_choice_agreement=1.0000 relative_logit_error=1.5e-05 positions=128
+FP32SHAPE 4B bf16 stock vs bf16 fast: top_choice_agreement=0.8672 relative_logit_error=5.6e-02 positions=128
+FP32SHAPE 4B bf16 stock vs fp32 stock: top_choice_agreement=0.7266 relative_logit_error=1.5e-01 positions=128
+exit=0 hottest_junction=92C

@@ -1,0 +1,27 @@
+MODEL 0.6B (random weights) parameters=0.60B
+EQUIV 0.6B (random weights): top_choice_agreement=0.9531 relative_logit_error=8.9e-03 positions=128
+SWEEP 0.6B (random weights) history=1000 batch=1 stock: 30.1 ms/step 33 tok/s peak=1.4GiB
+SWEEP 0.6B (random weights) history=1000 batch=1 fast: 31.1 ms/step 32 tok/s peak=1.4GiB
+SWEEP 0.6B (random weights) history=1000 batch=2 stock: 30.3 ms/step 66 tok/s peak=1.6GiB
+SWEEP 0.6B (random weights) history=1000 batch=2 fast: 31.6 ms/step 63 tok/s peak=1.7GiB
+SWEEP 0.6B (random weights) history=1000 batch=4 stock: 30.8 ms/step 130 tok/s peak=2.2GiB
+SWEEP 0.6B (random weights) history=1000 batch=4 fast: 31.7 ms/step 126 tok/s peak=2.3GiB
+SWEEP 0.6B (random weights) history=1000 batch=8 stock: 33.4 ms/step 239 tok/s peak=3.1GiB
+SWEEP 0.6B (random weights) history=1000 batch=8 fast: 32.0 ms/step 250 tok/s peak=3.5GiB
+SWEEP 0.6B (random weights) history=4000 batch=1 stock: 34.2 ms/step 29 tok/s peak=2.2GiB
+SWEEP 0.6B (random weights) history=4000 batch=1 fast: 31.4 ms/step 32 tok/s peak=2.2GiB
+SWEEP 0.6B (random weights) history=4000 batch=2 stock: 37.2 ms/step 54 tok/s peak=3.1GiB
+SWEEP 0.6B (random weights) history=4000 batch=2 fast: 31.4 ms/step 64 tok/s peak=3.2GiB
+SWEEP 0.6B (random weights) history=4000 batch=4 stock: 46.7 ms/step 86 tok/s peak=5.1GiB
+SWEEP 0.6B (random weights) history=4000 batch=4 fast: 32.0 ms/step 125 tok/s peak=5.3GiB
+SWEEP 0.6B (random weights) history=4000 batch=8 stock: 59.8 ms/step 134 tok/s peak=9.1GiB
+SWEEP 0.6B (random weights) history=4000 batch=8 fast: 37.4 ms/step 214 tok/s peak=9.4GiB
+SWEEP 0.6B (random weights) history=12000 batch=1 stock: 55.3 ms/step 18 tok/s peak=4.1GiB
+SWEEP 0.6B (random weights) history=12000 batch=1 fast: 33.0 ms/step 30 tok/s peak=4.2GiB
+SWEEP 0.6B (random weights) history=12000 batch=2 stock: 64.9 ms/step 31 tok/s peak=7.1GiB
+SWEEP 0.6B (random weights) history=12000 batch=2 fast: 37.5 ms/step 53 tok/s peak=7.2GiB
+SWEEP 0.6B (random weights) history=12000 batch=4 stock: 89.2 ms/step 45 tok/s peak=13.1GiB
+SWEEP 0.6B (random weights) history=12000 batch=4 fast: 45.4 ms/step 88 tok/s peak=13.2GiB
+SWEEP 0.6B (random weights) history=12000 batch=8 stock: out of memory
+SWEEP 0.6B (random weights) history=12000 batch=8 fast: out of memory
+exit=0 hottest_junction=93C

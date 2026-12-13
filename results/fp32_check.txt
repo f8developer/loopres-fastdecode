@@ -1,0 +1,5 @@
+FP32 bf16 stock vs bf16 fast: top_choice_agreement=0.9950 probability_difference=0.00733 relative_logit_error=1.1e-02 positions=400
+FP32 fp32 stock vs fp32 fast: top_choice_agreement=1.0000 probability_difference=0.00000 relative_logit_error=1.1e-06 positions=400
+FP32 bf16 stock vs fp32 stock: top_choice_agreement=0.9925 probability_difference=0.00607 relative_logit_error=9.6e-03 positions=400
+FP32 bf16 fast vs fp32 stock: top_choice_agreement=0.9925 probability_difference=0.00798 relative_logit_error=1.1e-02 positions=400
+exit=0 hottest_junction=88C

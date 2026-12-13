@@ -1,0 +1,26 @@
+MODEL 1.7B parameters=1.72B
+SWEEP 1.7B history=1000 batch=1 stock: 39.1 ms/step 26 tok/s peak=3.5GiB
+SWEEP 1.7B history=1000 batch=1 fast: 38.9 ms/step 26 tok/s peak=3.6GiB
+SWEEP 1.7B history=1000 batch=2 stock: 40.7 ms/step 49 tok/s peak=3.8GiB
+SWEEP 1.7B history=1000 batch=2 fast: 40.2 ms/step 50 tok/s peak=3.9GiB
+SWEEP 1.7B history=1000 batch=4 stock: 44.1 ms/step 91 tok/s peak=4.4GiB
+SWEEP 1.7B history=1000 batch=4 fast: 41.7 ms/step 96 tok/s peak=4.5GiB
+SWEEP 1.7B history=1000 batch=8 stock: 46.9 ms/step 171 tok/s peak=5.5GiB
+SWEEP 1.7B history=1000 batch=8 fast: 42.8 ms/step 187 tok/s peak=5.8GiB
+SWEEP 1.7B history=4000 batch=1 stock: 46.7 ms/step 21 tok/s peak=4.4GiB
+SWEEP 1.7B history=4000 batch=1 fast: 39.9 ms/step 25 tok/s peak=4.4GiB
+SWEEP 1.7B history=4000 batch=2 stock: 50.3 ms/step 40 tok/s peak=5.5GiB
+SWEEP 1.7B history=4000 batch=2 fast: 41.9 ms/step 48 tok/s peak=5.6GiB
+SWEEP 1.7B history=4000 batch=4 stock: 60.8 ms/step 66 tok/s peak=7.8GiB
+SWEEP 1.7B history=4000 batch=4 fast: 45.1 ms/step 89 tok/s peak=7.9GiB
+SWEEP 1.7B history=4000 batch=8 stock: 74.4 ms/step 108 tok/s peak=12.3GiB
+SWEEP 1.7B history=4000 batch=8 fast: 52.3 ms/step 153 tok/s peak=12.6GiB
+SWEEP 1.7B history=12000 batch=1 stock: 67.4 ms/step 15 tok/s peak=6.6GiB
+SWEEP 1.7B history=12000 batch=1 fast: 45.8 ms/step 22 tok/s peak=6.7GiB
+SWEEP 1.7B history=12000 batch=2 stock: 77.9 ms/step 26 tok/s peak=10.0GiB
+SWEEP 1.7B history=12000 batch=2 fast: 50.8 ms/step 39 tok/s peak=10.1GiB
+SWEEP 1.7B history=12000 batch=4 stock: 103.7 ms/step 39 tok/s peak=16.8GiB
+SWEEP 1.7B history=12000 batch=4 fast: out of memory
+SWEEP 1.7B history=12000 batch=8 stock: out of memory
+SWEEP 1.7B history=12000 batch=8 fast: out of memory
+exit=0 hottest_junction=92C

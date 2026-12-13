@@ -1,0 +1,11 @@
+# fastdecode_check.py, 2026-12-13
+# RX 7900 XTX, PyTorch 2.14.1+rocm7.2, transformers 5.2.0, LoopRes-Qwen3-1.7B (bf16)
+# run twice, equivalence lines identical both times, speed lines from the second run (three history lengths)
+SAME top_choice_agreement=0.9950 probability_difference=0.00733 steps=200
+SPEED stock: 40.6 ms per step at 1000 history, peak=3.8GiB
+SPEED fast: 40.1 ms per step at 1000 history, peak=3.9GiB
+SPEED stock: 50.6 ms per step at 4000 history, peak=5.5GiB
+SPEED fast: 42.3 ms per step at 4000 history, peak=5.6GiB
+SPEED stock: 78.0 ms per step at 12000 history, peak=10.0GiB
+SPEED fast: 51.0 ms per step at 12000 history, peak=10.1GiB
+exit=0 hottest_junction=86C

@@ -1,0 +1,15 @@
+MODEL 8B (random weights) parameters=8.19B
+EQUIV 8B (random weights): top_choice_agreement=0.6719 relative_logit_error=1.5e-01 positions=128
+SWEEP 8B (random weights) history=1000 batch=1 stock: 88.5 ms/step 11 tok/s peak=15.7GiB
+SWEEP 8B (random weights) history=1000 batch=1 fast: 87.8 ms/step 11 tok/s peak=15.8GiB
+SWEEP 8B (random weights) history=1000 batch=2 stock: 89.6 ms/step 22 tok/s peak=16.1GiB
+SWEEP 8B (random weights) history=1000 batch=2 fast: 88.4 ms/step 23 tok/s peak=16.2GiB
+SWEEP 8B (random weights) history=1000 batch=4 stock: 92.7 ms/step 43 tok/s peak=16.9GiB
+SWEEP 8B (random weights) history=1000 batch=4 fast: 89.8 ms/step 45 tok/s peak=17.2GiB
+SWEEP 8B (random weights) history=4000 batch=1 stock: 96.9 ms/step 10 tok/s peak=16.9GiB
+SWEEP 8B (random weights) history=4000 batch=1 fast: 88.6 ms/step 11 tok/s peak=17.0GiB
+SWEEP 8B (random weights) history=4000 batch=2 stock: 104.1 ms/step 19 tok/s peak=18.6GiB
+SWEEP 8B (random weights) history=4000 batch=2 fast: 90.7 ms/step 22 tok/s peak=18.7GiB
+SWEEP 8B (random weights) history=4000 batch=4 stock: out of memory
+SWEEP 8B (random weights) history=4000 batch=4 fast: out of memory
+exit=0 hottest_junction=89C

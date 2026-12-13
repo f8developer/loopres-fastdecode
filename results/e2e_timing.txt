@@ -1,0 +1,10 @@
+E2E stock batch 1: 7576 tokens in 216s = 35.1 tok/s
+E2E stock batch 2: 8192 tokens in 185s = 44.2 tok/s
+E2E stock batch 3: 6692 tokens in 216s = 31.0 tok/s
+E2E stock total: 22460 tokens in 617s = 36.4 tok/s
+E2E fast batch 1: 8192 tokens in 177s = 46.4 tok/s
+E2E fast batch 2: 8192 tokens in 170s = 48.1 tok/s
+E2E fast batch 3: 5749 tokens in 177s = 32.6 tok/s
+E2E fast total: 22133 tokens in 523s = 42.3 tok/s
+E2E fast is 1.16x the stock speed (max_new=4096, 6 prompts)
+exit=0 hottest_junction=87C
